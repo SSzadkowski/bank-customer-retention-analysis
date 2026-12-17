@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.idea/
+*.pyc
+.env
+Thumbs.db
+.DS_Store
+bank_churn.db
